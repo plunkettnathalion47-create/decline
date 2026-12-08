@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cg_bg">#141218</color>
+    <color name="cg_card">#211F26</color>
+    <color name="cg_field">#2B2930</color>
+    <color name="cg_primary">#D0BCFF</color>
+    <color name="cg_on_primary">#381E72</color>
+    <color name="cg_text">#E6E0E9</color>
+    <color name="cg_text_dim">#CAC4D0</color>
+    <color name="cg_error">#F2B8B5</color>
+</resources>
